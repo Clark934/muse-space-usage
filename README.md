@@ -1,10 +1,18 @@
 # Muse Space Usage Patterns
 
-**中文说明见 [README.zh-CN.md](README.zh-CN.md).**
+**English** · [中文](README.zh-CN.md)
+
+![Muse Space usage patterns](assets/hero.webp)
 
 Patterns and small templates for Muse Spaces that stay useful after the first demo.
 
-This repository is not a large template gallery. It records a narrower lesson from daily use: a Space works when entry is fast, data stays current, and the assistant does the bookkeeping. Four working templates are included. Each is one self-contained HTML file with `localStorage` persistence and clearly labeled sample data.
+This is not a template gallery. It records what survived daily use: entry is fast, data stays current, and the assistant does the bookkeeping. Four working templates are included, each one self-contained HTML file with `localStorage` persistence and clearly labeled sample data, plus eight more usages that proved out in late December 2026.
+
+<p align="center">
+  <img src="assets/example-en.webp" width="340" alt="Example Space dashboard in English (illustration)">
+</p>
+
+<p align="center"><em>Illustration with generic sample data — not a screenshot of real records.</em></p>
 
 ## Core patterns
 
@@ -52,6 +60,21 @@ Return windows, trial expirations, subscription renewals, warranty dates, and fi
 
 Recommendations should say where they came from: official page, receipt, review sample, community post, or personal note. A score without a source is decoration.
 
+## More usages (late December 2026)
+
+Eight usages added after the first templates, each written up as problem / shape / rules in [patterns/more-usages.md](patterns/more-usages.md):
+
+| Usage | One line |
+|---|---|
+| Outing guide | Research checklist turned into a shareable lunch guide: parking, ordering, route cards. Generalized as [Clark934/outing-guide](https://github.com/Clark934/outing-guide) |
+| Content experiment tracker | Hypothesis loop for a content site: publish, measure, pre-registered thresholds, weekly review; never auto-publish |
+| Free-perks center | Free APIs, credits, and trials graded by real value, deadlines watched, verify-first; the agent never claims or pays |
+| Social-post archive | Every fed post saved with category, summary, credibility label, verdict, and action status |
+| Team HQ | One dashboard for a multi-agent setup: status cards, daily digest, handoff desk |
+| Recipe box | Import from video, link, photo, or a countertop ingredient shot; ingredients link to the shopping list |
+| Slow-moving trackers | Priority-date chart, fridge inventory, wine shelf advice — refreshed on each domain's real cadence |
+| Self-monitoring | Usage/billing dashboard from percentages only, plus an AI-degradation risk monitor |
+
 ## Templates
 
 | Template | Main entry | What it does |
@@ -66,7 +89,7 @@ Machine-readable index: [templates.json](templates.json). Skill definition: [SKI
 ## How to use a template
 
 1. Open `templates/<slug>/index.html` in a browser, or ask Muse to create a Space from it.
-2. Replace the `SAMPLE / 示例` records with real data. Delete samples you do not need.
+2. Replace the labeled sample records with real data. Delete samples you do not need.
 3. Data stays in the browser or Space `localStorage`. Nothing is uploaded by these templates.
 
 Photo fields store a small preview as a data URL only when the image is small enough. The templates do **not** perform AI recognition by themselves; in a Muse Space, the assistant reads the photo and fills the recognition fields.
@@ -81,22 +104,15 @@ Photo fields store a small preview as a data URL only when the image is small en
 ## Repository layout
 
 ```text
-README.md / README.zh-CN.md
-SKILL.md                 trigger + flow + generation rules
-templates.json           machine-readable template index
-patterns/                three usage patterns
-templates/<slug>/        index.html + README.md per template
-LICENSE                  MIT
+README.md / README.zh-CN.md   English primary, Chinese secondary
+SKILL.md                      trigger + flow + generation rules
+templates.json                machine-readable template index
+assets/                       hero + example illustrations
+patterns/                     usage patterns (EN + zh-CN)
+templates/<slug>/             index.html + README.md per template
+LICENSE                       MIT
 ```
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
----
-
-## 中文摘要
-
-这不是又一个模板大全，而是日常使用里留下的几条规矩：拍照优先、说话其次、打字最后；先用真实数据验证，再决定要不要做成 app；Space 由助手维护，不靠人记得填表；已拥有、想要、盯梢分开；期限做成雷达，不写成备忘；推荐标来源。
-
-四个模板都是单文件 HTML，数据存在浏览器 `localStorage`，示例数据标了 `SAMPLE / 示例`。完整中文版见 [README.zh-CN.md](README.zh-CN.md)。
